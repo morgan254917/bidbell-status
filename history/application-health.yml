@@ -1,7 +1,7 @@
 url: https://bidbell-workspace.onrender.com/api/health
-status: up
-code: 200
-responseTime: 245
-lastUpdated: 2026-11-06T17:54:12.029Z
+status: down
+code: 503
+responseTime: 72
+lastUpdated: 2026-12-31T16:43:47.681Z
 startTime: 2026-11-06T17:54:11.776Z
 generator: Upptime <https://github.com/upptime/upptime>
